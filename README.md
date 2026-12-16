@@ -1,5 +1,3 @@
-# Shuttling-Metro-Train-Between-Stations
-Automated metro train movement between stations using embedded systems, microcontroller and C programming.
 # Shuttling Metro Train Between Stations
 
 An embedded systems project that automates a metro train shuttling between two stations. It uses an Arduino Uno, an L298 motor driver and IR sensors, with an I2C LCD for status display.
