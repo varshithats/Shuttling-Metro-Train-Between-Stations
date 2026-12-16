@@ -71,3 +71,13 @@ The train starts at Station 1, travels to Station 2, stops for a set time, then 
 
 ## Project Domain
 Embedded Systems
+
+![Metro Train](train.jpg)
+
+## Flow Chart
+![Flow Chart](flowchart.jpg)
+
+## Hardware
+![IR Sensor](irsensor.jpg)
+![L298 Motor Driver](l298.jpg)
+![LCD](lcd.jpg)
